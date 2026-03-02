@@ -1,0 +1,17 @@
+megs:
+32
+display_library: sdl
+romimage:
+file=/usr/share/bochs/BIOS-bochs-latest
+vgaromimage:
+ata0-master:
+boot:
+log:
+clock:
+cpu:
+file=/usr/share/bochs/VGABIOS-lgpl-latest
+type=cdrom, path=os.iso, status=inserted
+cdrom
+bochslog.txt
+sync=realtime, time0=local
+count=1, ips=1000000
